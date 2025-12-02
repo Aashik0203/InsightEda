@@ -1,0 +1,5 @@
+{
+  "name": "InsightFlow EDA",
+  "description": "A powerful, client-side Exploratory Data Analysis tool. Upload CSVs to instantly generate statistical summaries, visualizations, and AI-powered data insights using Gemini.",
+  "requestFramePermissions": []
+}
